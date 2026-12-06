@@ -1,5 +1,5 @@
 name: dartpad
-description: A professional task manager built with Flutter.
+description: دفتر المصاريف والديون بالدينار الجزائري
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   shared_preferences: ^2.2.2
-  webview_flutter: ^4.2.2
 
 flutter:
   uses-material-design: true
+  
